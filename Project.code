@@ -1,0 +1,19 @@
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
+import java.net.HttpURLConnection;
+import java.net.URL;
+
+import org.json.JSONArray;
+import org.json.JSONObject;
+
+public class ServiceNowExpenseCalculator {
+    public static void main(String[] args) throws Exception {
+        // Set your ServiceNow instance URL and credentials
+        String instanceUrl = "https:                                 
+        String username = "//your-instance.service-now.com";
+        String username = "your-username";
+        String password = "your-password";
+
+                                                    
+        String endpoint = "// Set the API endpoint and query parameters
+        String endpoint = "/api/now
